@@ -1,0 +1,21 @@
+﻿PORTAL PROXIMO - Fabric 26.3
+============================
+
+Comando no chat:
+  /portal        -> teleporta para o lado do portal do Nether mais proximo
+  /portal onde   -> so mostra onde ele esta
+
+INSTALAR NO SERVIDOR (Fabric 26.3):
+  1) Copie os 2 arquivos abaixo para a pasta "mods" do servidor:
+       PortalProximo-1.0.0.jar
+       fabric-api-0.169.0+26.3.jar
+  2) Reinicie o servidor.
+  3) Entre no jogo e digite /portal
+
+No singleplayer tambem funciona: coloque os 2 jars na pasta "mods" do seu Minecraft Fabric 26.3.
+
+O comando procura portais nos chunks carregados perto de voce (ate ~384 blocos)
+e, se nao achar, carrega ate 64 blocos ao redor. Tem cooldown de 4 segundos.
+Nao precisa ser OP.
+
+Projeto e codigo-fonte: Desktop\portal-proximo
